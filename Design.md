@@ -3,9 +3,10 @@
 ```mermaid
 flowchart TD
     server ---> common
+    client ---> common
+
     server ---> aggregator
 
-    client ---> common
     client ---> charts
 
     common ---> wire
