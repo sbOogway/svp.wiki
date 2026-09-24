@@ -5,7 +5,6 @@ flowchart TD
 
     client
     server
-    common
 
 
     client ---> charts
