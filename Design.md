@@ -1,11 +1,11 @@
 ```mermaid
-server --> common
-server --> aggregator
+server ---> common
+server ---> aggregator
 
-client --> common
-client --> charts
+client ---> common
+client ---> charts
 
-common --> wire
+common ---> wire
 
-wire --> transport
+wire ---> transport
 ```
