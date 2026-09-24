@@ -1,11 +1,14 @@
+# c4 design
+## Components
 ```mermaid
-server ---> common
-server ---> aggregator
+flowchart TD
+    server ---> common
+    server ---> aggregator
 
-client ---> common
-client ---> charts
+    client ---> common
+    client ---> charts
 
-common ---> wire
+    common ---> wire
 
-wire ---> transport
+    wire ---> transport
 ```
