@@ -2,14 +2,19 @@
 ## Components
 ```mermaid
 flowchart TD
-    server ---> common
-    client ---> common
 
-    server ---> aggregator
+    client
+    server
+
 
     client ---> charts
+    client ---> common
+
+
+    server ---> aggregator    
+    server ---> common
+
 
     common ---> wire
-
     wire ---> transport
 ```
